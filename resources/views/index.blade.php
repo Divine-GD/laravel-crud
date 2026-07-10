@@ -9,8 +9,11 @@
     <h1>Laravel CRUD</h1>
     <p>Welcome to the Laravel CRUD application!</p>
 
-    <a href="" class="btn btn-primary">
-     View Users
+    <a href="/create" class="btn btn-primary">
+     Create Items
+    </a>
+    <a href="/read" class="btn btn-secondary">
+     Read Items
     </a>
 </body>
 </html>
