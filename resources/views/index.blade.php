@@ -9,10 +9,10 @@
     <h1>Laravel CRUD</h1>
     <p>Welcome to the Laravel CRUD application!</p>
 
-    <a href="/create" class="btn btn-primary">
+    <a href="/create" wire:navigate.hover class="btn btn-primary">
      Create Items
     </a>
-    <a href="/read" class="btn btn-secondary">
+    <a href="/read" wire:navigate.hover class="btn btn-secondary">
      Read Items
     </a>
 </body>

@@ -1,21 +1,12 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\AppC;
+use App\Http\Controllers\CreatesOpsC;
 
-Route::get('/', function () {
-    return view('index');
-});
-
-
-Route::get('/create', function () {
-    $createTypes = [
-        ['Type' => 'User Create', 'Description' => 'Used in creating new user', 'Link' => '/create/user'],
-        ['Type' => 'Product Create', 'Description' => 'Used in creating new product', 'Link' => '/create/product'],
-        ['Type' => 'Order Create', 'Description' => 'Used in creating new order', 'Link' => '/create/order'],
-    ];
-    $greetings = "Hello, welcome to the create page!";
-    return view('create.index', compact('createTypes', 'greetings'));
-});
+Route::get('/', [AppC::class, 'index']);
+Route::get('/create', [CreatesOpsC::class, 'index']);
+ 
 
 
 Route::get('/read', function () {
